@@ -10,5 +10,4 @@
 1. ⬆️ Pushed undefined commit(s) to [BengiVega/BengiVega](https://github.com/BengiVega/BengiVega)<br>
 2. ⬆️ Pushed undefined commit(s) to [BengiVega/BengiVega](https://github.com/BengiVega/BengiVega)<br>
 3. ⬆️ Pushed undefined commit(s) to [BengiVega/miPrimerRepo](https://github.com/BengiVega/miPrimerRepo)<br>
-4. ⭐ Starred [github/gitignore](https://github.com/github/gitignore)<br>
 <!--RECENT_ACTIVITY:end-->
