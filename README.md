@@ -9,5 +9,4 @@
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [BengiVega/BengiVega](https://github.com/BengiVega/BengiVega)<br>
 2. ⬆️ Pushed undefined commit(s) to [BengiVega/BengiVega](https://github.com/BengiVega/BengiVega)<br>
-3. ⬆️ Pushed undefined commit(s) to [BengiVega/miPrimerRepo](https://github.com/BengiVega/miPrimerRepo)<br>
 <!--RECENT_ACTIVITY:end-->
