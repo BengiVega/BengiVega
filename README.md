@@ -7,5 +7,4 @@
 
 ### :zap: Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [BengiVega/BengiVega](https://github.com/BengiVega/BengiVega)<br>
 <!--RECENT_ACTIVITY:end-->
